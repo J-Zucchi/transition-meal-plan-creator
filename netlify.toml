@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "/*"
+  to = "https://transition-meal-planner-preview.jay18.chatgpt.site/:splat"
+  status = 200
+  force = true
